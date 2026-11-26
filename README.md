@@ -1,6 +1,9 @@
 # @tradejs/strategy-volatility-compression-breakout
 
-TradeJS strategy plugin providing `VolatilityCompressionBreakout`.
+VolatilityCompressionBreakout looks for price to leave a narrow range after a
+quiet period. The setup starts with a drop in volatility.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/volatility-compression-breakout).
 
 ## Strategy overview
 

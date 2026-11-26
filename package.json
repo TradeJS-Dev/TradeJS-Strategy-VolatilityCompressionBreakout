@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-volatility-compression-breakout",
   "version": "3.0.5",
-  "description": "Compression-to-expansion breakout strategy using ATR and Bollinger ranks, range expansion, volume, and optional context filters for TradeJS.",
+  "description": "VolatilityCompressionBreakout looks for price to leave a narrow range after a quiet period.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {
